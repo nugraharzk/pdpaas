@@ -1,3 +1,7 @@
+'use client';
+
+/* eslint-disable @next/next/no-img-element */
+
 import React, { useState } from 'react'
 
 const ERROR_IMG_SRC =

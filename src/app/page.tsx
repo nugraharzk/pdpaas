@@ -13,12 +13,12 @@ import Why from '@/components/elements/Why';
 import { Separator } from '@/components/ui/separator';
 
 const Separate = () => (
-  <div className="max-w-8xl mx-auto my-4 px-20">
+  <div className="mx-auto my-4 max-w-8xl px-20">
     <Separator />
   </div>
 );
 
-const Home = () => {
+export default function HomePage() {
   return (
     <div className="min-h-screen">
       <Header />
@@ -34,14 +34,10 @@ const Home = () => {
         <Separate />
         <Pricing />
         <FAQ />
-        <Testimonial
-          image="https://images.unsplash.com/photo-1630283017802-785b7aff9aac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzYxMDU4NjUxfDA&ixlib=rb-4.1.0&q=80&w=1080"
-        />
+        <Testimonial image="https://images.unsplash.com/photo-1630283017802-785b7aff9aac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzYxMDU4NjUxfDA&ixlib=rb-4.1.0&q=80&w=1080" />
         <Contact />
       </main>
       <Footer />
     </div>
   );
 }
-
-export default Home;

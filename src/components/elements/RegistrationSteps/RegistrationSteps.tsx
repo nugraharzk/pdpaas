@@ -1,3 +1,5 @@
+'use client';
+
 import { CheckCircle, FileText, Settings, TrendingUp, Users } from 'lucide-react';
 import { motion } from 'motion/react';
 

@@ -1,3 +1,7 @@
+'use client';
+
+import Image from 'next/image';
+
 import tokped from '@/assets/images/tokped.png';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -52,12 +56,16 @@ const Violation = ({ learnMore = true }: ViolationProps) => {
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
               <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow overflow-hidden gap-2 pt-0">
-                <div className="aspect-square overflow-hidden p-4">
-                  <img 
-                    src={violation.image} 
-                    alt={violation.title}
-                    className="w-full h-full object-cover rounded-xl"
-                  />
+                <div className="aspect-square px-4 pt-4">
+                  <div className="relative h-full w-full overflow-hidden rounded-xl">
+                    <Image
+                      src={violation.image}
+                      alt={violation.title}
+                      fill
+                      className="object-cover"
+                      sizes="(min-width: 1024px) 320px, 50vw"
+                    />
+                  </div>
                 </div>
                 <CardHeader>
                   <CardTitle className="text-xl font-alt text-[#2D3748]">

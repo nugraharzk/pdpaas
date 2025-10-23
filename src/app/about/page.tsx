@@ -1,4 +1,6 @@
-import AboutComponents from '@/components/elements/About';
+import type { Metadata } from 'next';
+
+import AboutSection from '@/components/elements/About';
 import Contact from '@/components/elements/Contact';
 import DataDefinition from '@/components/elements/DataDefinition';
 import Footer from '@/components/elements/Footer';
@@ -12,17 +14,23 @@ import Violation from '@/components/elements/Violation';
 import { Separator } from '@/components/ui/separator';
 
 const Separate = () => (
-  <div className="max-w-8xl mx-auto px-20">
+  <div className="mx-auto max-w-8xl px-20">
     <Separator />
   </div>
 );
 
-const About = () => {
+export const metadata: Metadata = {
+  title: 'Tentang PatuhPDP',
+  description:
+    'Pelajari bagaimana PatuhPDP membantu organisasi memenuhi UU Perlindungan Data Pribadi melalui solusi menyeluruh dan kolaboratif.',
+};
+
+export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white">
       <Header />
       <main>
-        <AboutComponents />
+        <AboutSection />
         <Separate />
         <Glance />
         <Separate />
@@ -36,11 +44,9 @@ const About = () => {
         <Violation learnMore={false} />
         <Separate />
         <Solution />
-        <Contact variant='light' />
+        <Contact variant="light" />
       </main>
       <Footer />
     </div>
   );
-};
-
-export default About;
+}

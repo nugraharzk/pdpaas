@@ -1,3 +1,5 @@
+'use client';
+
 import { Award, Clock, Globe, Shield, TrendingUp, Users } from 'lucide-react';
 import { motion } from 'motion/react';
 

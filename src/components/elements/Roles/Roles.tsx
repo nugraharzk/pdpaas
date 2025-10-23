@@ -1,3 +1,7 @@
+'use client';
+
+import Image from 'next/image';
+
 import rolesDiagram from '@/assets/images/roles.svg';
 import { Badge } from '@/components/ui/badge';
 import { motion } from 'motion/react';
@@ -49,11 +53,13 @@ const Roles = () => {
           className="mt-12 rounded-3xl bg-gray-100 p-6 md:p-10"
         >
           <div className="overflow-hidden rounded-2xl p-4 md:p-6">
-            <img
+            <Image
               src={rolesDiagram}
               alt="Diagram ekosistem PDP"
               className="mx-auto h-auto w-full max-w-[880px]"
               loading="lazy"
+              width={960}
+              height={600}
             />
           </div>
         </motion.div>

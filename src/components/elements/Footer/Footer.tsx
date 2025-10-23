@@ -1,3 +1,7 @@
+'use client';
+
+import Image from 'next/image';
+
 import Icon from '@/assets/images/icon-light.svg';
 import { Mail, MapPin, Phone } from 'lucide-react';
 
@@ -31,7 +35,7 @@ const Footer = () => {
           <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
             <div className="max-w-xl space-y-6">
               <div className="flex items-center gap-3">
-                <img src={Icon} alt="Logo" className="h-10" />
+                <Image src={Icon} alt="PatuhPDP" className="h-10 w-auto" width={40} height={40} />
               </div>
               <p className="text-sm leading-relaxed text-[#C5CCE4]">
                 Indonesia&apos;s leading Personal Data Protection compliance platform. Helping

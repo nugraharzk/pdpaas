@@ -1,3 +1,8 @@
+'use client';
+
+import Image from 'next/image';
+import Link from 'next/link';
+
 import heroImage from '@/assets/images/hero.svg';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
@@ -23,10 +28,13 @@ const Hero = () => {
             dalam satu layanan yang scalable untuk UMKM hingga Enterprise.
           </p>
           <Button
-            className="bg-[#E31B23] hover:bg-[#C41820] text-white rounded-lg px-8 py-4 h-auto text-base font-semibold shadow-lg hover:shadow-xl transition-all duration-200 inline-flex items-center gap-2"
+            asChild
+            className="inline-flex h-auto items-center gap-2 rounded-lg bg-[#E31B23] px-8 py-4 text-base font-semibold text-white shadow-lg transition-all duration-200 hover:bg-[#C41820] hover:shadow-xl"
           >
-            Konsultasi Gratis
-            <ArrowRight className="w-5 h-5" />
+            <Link href="/#kontak" scroll>
+              Konsultasi Gratis
+              <ArrowRight className="h-5 w-5" />
+            </Link>
           </Button>
         </motion.div>
 
@@ -39,10 +47,13 @@ const Hero = () => {
           <div className="relative w-full max-w-2xl">
             <div className="pointer-events-none absolute -top-24 left-1/2 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(49,119,255,0.18)_0%,rgba(255,255,255,0)_70%)] blur-2xl -z-10" />
             <div className="pointer-events-none absolute inset-0 -z-20 rounded-[48px] bg-[linear-gradient(135deg,rgba(67,110,255,0.12)_0%,rgba(255,255,255,0)_60%)]" />
-            <img 
-              src={heroImage} 
-              alt="Data Security Illustration" 
-              className="w-full h-auto object-contain drop-shadow-2xl"
+            <Image
+              src={heroImage}
+              alt="Data Security Illustration"
+              className="h-auto w-full object-contain drop-shadow-2xl"
+              priority
+              width={960}
+              height={720}
             />
           </div>
         </motion.div>

@@ -1,3 +1,5 @@
+'use client';
+
 // React import not required with the new JSX transform
 
 const Loading = ({ message = 'Memuat...' }: { message?: string }) => {
